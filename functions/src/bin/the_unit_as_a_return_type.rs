@@ -1,5 +1,5 @@
 fn main() {
-    let result = mystery();
+    let _result = mystery();
 }
 
 fn mystery() {
